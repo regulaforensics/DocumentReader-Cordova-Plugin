@@ -13,7 +13,7 @@
   "author": "Regula Forensics Inc.",
   "license": "commercial",
   "dependencies": {
-    "@regulaforensics/cordova-plugin-document-reader-api": "9.11.1007-rc",
+    "@regulaforensics/cordova-plugin-document-reader-api": "9.12.1008-rc",
     "@regulaforensics/cordova-plugin-document-reader-core-fullauthrfid": "9.12.4231-rc",
     "cordova-android": "15.0.0",
     "cordova-ios": "8.1.1",
